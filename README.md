@@ -20483,9 +20483,3 @@ QRCode.createBytes = function(buffer, rsBlocks) {
   </script>
 </body>
 </html>
-
-<!-- RC27: robust CSV parser supports semicolon, tab, comma, official and source-table headers -->
-
-<!-- RC37: full integration review, canonical Head Office display, enhanced health diagnostics -->
-
-<!-- RC42: Insufficient approved budgets can be increased through controlled amendment requests and approval while preserving original and revised ceiling audit history. -->
